@@ -19,20 +19,6 @@ And compile it with:
 go build -o monica-disgo ./cmd/monica-disgo
 ```
 
-### IRC (Lightning)
-> [!NOTE]
-> Due to issues with Lightning, it is planned on being dropped in favor of another IRC bot library
-
-The same as with Discord but with a slightly different path, run it with:
-```sh
-go run ./cmd/monica-lightning
-```
-
-And to compile it, run:
-```sh
-go build -o monica-lightning ./cmd/monica-lightning
-```
-
 ## FAQ
 
 #### Why is this bot configured entirely through environment variables?
